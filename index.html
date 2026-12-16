@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daydream Diaries | A little space for every story</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/store.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header class="site-header">
+
+        <div class="nav-shell">
+
+            <!-- LOGO -->
+            <a href="#home" class="brand">
+
+                <svg class="brand-icon" viewBox="0 0 50 50" fill="none">
+                    <path d="M25 43 C24 29 25 16 25 7"
+                          stroke="currentColor" stroke-width="1.5"
+                          stroke-linecap="round"/>
+
+                    <path d="M25 25 C13 25 8 17 10 10
+                             C20 10 26 15 25 25Z"
+                          stroke="currentColor" stroke-width="1.5"
+                          fill="none"/>
+
+                    <path d="M25 33 C37 33 43 25 40 18
+                             C30 18 24 23 25 33Z"
+                          stroke="currentColor" stroke-width="1.5"
+                          fill="none"/>
+
+                    <path d="M25 13 C21 7 24 3 28 2
+                             C33 7 30 12 25 13Z"
+                          stroke="currentColor" stroke-width="1.5"
+                          fill="none"/>
+                </svg>
+
+                <span class="brand-text">
+                    <span class="brand-name">Daydream <em>Diaries</em></span>
+                    <span class="brand-caption">JOURNALING & CREATIVE GOODS</span>
+                </span>
+
+            </a>
+
+
+            <!-- MOBILE MENU BUTTON -->
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-panel">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <!-- NAVIGATION LINKS + ACTIONS -->
+            <div class="nav-panel" id="nav-panel">
+
+                <nav class="main-navigation" aria-label="Main navigation">
+
+                    <a href="#home" class="nav-link active">Home</a>
+
+
+                    <!-- JOURNALING DROPDOWN -->
+                    <div class="nav-dropdown">
+
+                        <button class="nav-dropdown-toggle"
+                                type="button"
+                                aria-expanded="false">
+
+                            Journaling
+                            <span class="chevron">⌄</span>
+
+                        </button>
+
+                        <div class="dropdown-menu">
+
+                            <a href="#junk-journaling">
+                                <span class="dropdown-dot junk-dot"></span>
+                                Junk Journaling
+                            </a>
+
+                            <a href="#bullet-journaling">
+                                <span class="dropdown-dot bullet-dot"></span>
+                                Bullet Journaling
+                            </a>
+
+                            <a href="#art-journaling">
+                                <span class="dropdown-dot art-dot"></span>
+                                Art Journaling
+                            </a>
+
+                            <a href="#travel-journaling">
+                                <span class="dropdown-dot travel-dot"></span>
+                                Travel Journaling
+                            </a>
+
+                            <a href="#daily-journaling">
+                                <span class="dropdown-dot daily-dot"></span>
+                                Daily Journaling
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <a href="#shop" class="nav-link">Shop</a>
+
+                    <a href="#about" class="nav-link">Our Story</a>
+
+                </nav>
+
+
+                <!-- ACCOUNT & SHOPPING BAG -->
+                <div class="nav-actions">
+
+                    <a href="login.html" class="account-link">
+
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="8" r="3.5"/>
+                            <path d="M5 21 C5 16.5 8 14 12 14
+                                     C16 14 19 16.5 19 21"/>
+                        </svg>
+
+                        <span>Account</span>
+
+                    </a>
+
+
+                    <a href="cart.html" class="bag-link">
+
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M5 8H19L20 21H4L5 8Z"/>
+                            <path d="M9 9V6C9 4 10.3 3 12 3
+                                     C13.7 3 15 4 15 6V9"/>
+                        </svg>
+
+                        <span>Bag</span>
+
+                        <span class="bag-count">0</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    
+<!-- ==================================
+     DAYDREAM DIARIES HOMEPAGE
+================================== -->
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="welcome-hero" id="home">
+
+        <div class="hero-paper-decoration"></div>
+
+        <!-- LEFT: INTRODUCTION -->
+        <div class="welcome-copy">
+
+            <p class="welcome-eyebrow">
+                <span>✳</span>
+                A JOURNALING & CREATIVE GOODS STUDIO
+            </p>
+
+            <h1>
+                A little space <br>
+                for every <em>daydream.</em>
+            </h1>
+
+            <div class="welcome-divider">
+                <span></span>
+                <span>✿</span>
+                <span></span>
+            </div>
+
+            <p class="welcome-description">
+                Every thought has a place, every memory deserves
+                a page, and every little idea can become something
+                beautiful.
+
+                Discover a world of journaling, creativity,
+                and things worth remembering.
+            </p>
+
+            <div class="welcome-buttons">
+
+                <a href="#discover" class="welcome-primary">
+                    Find your journaling style
+                    <span>↗</span>
+                </a>
+
+                <a href="#shop" class="welcome-secondary">
+                    Explore the shop
+                </a>
+
+            </div>
+
+            <div class="welcome-bottom-note">
+                CREATE <span>✿</span>
+                COLLECT <span>✿</span>
+                REMEMBER
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT: BOTANICAL ILLUSTRATION -->
+        <div class="botanical-stage">
+
+            <div class="botanical-circle"></div>
+
+            <!-- DECORATIVE FLOWERS -->
+
+            <img src="Images/old1.jpg"
+                 class="flower flower-one"
+                 alt="">
+
+            <img src="Images/old2.jpg"
+                 class="flower flower-two"
+                 alt="">
+
+            <img src="Images/old3.jpg"
+                 class="flower flower-three"
+                 alt="">
+
+            <img src="Images/old4.jpg"
+                 class="flower flower-four"
+                 alt="">
+
+            <img src="Images/old5.jpg"
+                 class="flower flower-five"
+                 alt="">
+
+            <img src="Images/old7.jpg"
+                 class="flower flower-six"
+                 alt="">
+
+            <img src="Images/old9.jpg"
+                 class="flower flower-seven"
+                 alt="">
+
+            <img src="Images/old10.jpg"
+                 class="flower flower-eight"
+                 alt="">
+
+            <img src="Images/old11.jpg"
+                 class="flower flower-nine"
+                 alt="">
+
+
+            <!-- CENTER PAPER CARD -->
+            <div class="botanical-note">
+
+                <div class="note-top">
+                    <span>DAYDREAM DIARIES</span>
+                    <span>VOL. 01</span>
+                </div>
+
+                <div class="note-flower">✿</div>
+
+                <h2>
+                    A story <br>
+                    worth <em>keeping.</em>
+                </h2>
+
+                <p>
+                    LITTLE THOUGHTS,
+                    LOVELY THINGS,
+                    ENDLESS STORIES.
+                </p>
+
+                <div class="note-line"></div>
+
+                <span class="note-bottom">EST. IN DAYDREAMS ♡</span>
+
+            </div>
+
+
+            <div class="botanical-side-label">
+                A COLLECTION OF LITTLE THINGS
+            </div>
+
+        </div>
+
+
+        <div class="welcome-scroll">
+            <span>01</span>
+            <span></span>
+            SCROLL TO DISCOVER
+        </div>
+
+    </section>
+
+
+
+    <!-- CATEGORY DISCOVERY -->
+    <section class="style-finder" id="discover">
+
+        <div class="style-finder-header">
+
+            <div>
+                <p class="style-eyebrow">
+                    FIND YOUR LITTLE CORNER
+                </p>
+
+                <h2>
+                    What kind of story <br>
+                    will you <em>create?</em>
+                </h2>
+            </div>
+
+            <p class="style-intro">
+                Five different ways to fill a page.
+                Find the one that feels most like you.
+            </p>
+
+        </div>
+
+
+        <div class="style-grid">
+
+
+            <!-- JUNK -->
+            <a href="#junk-journaling"
+               class="style-card style-junk">
+
+                <div class="style-card-image">
+                    <img src="Images/junk1.jpg"
+                         alt="Junk journaling">
+
+                    <span>01</span>
+                </div>
+
+                <div class="style-card-info">
+                    <p>COLLECT & CREATE</p>
+                    <h3>Junk Journaling</h3>
+                    <span>Discover the style ↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- BULLET -->
+            <a href="#bullet-journaling"
+               class="style-card style-bullet">
+
+                <div class="style-card-image">
+                    <img src="Images/bullet1.jpg"
+                         alt="Bullet journaling">
+
+                    <span>02</span>
+                </div>
+
+                <div class="style-card-info">
+                    <p>PLAN & ORGANIZE</p>
+                    <h3>Bullet Journaling</h3>
+                    <span>Discover the style ↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- ART -->
+            <a href="#art-journaling"
+               class="style-card style-art">
+
+                <div class="style-card-image">
+                    <img src="Images/art1.jpg"
+                         alt="Art journaling">
+
+                    <span>03</span>
+                </div>
+
+                <div class="style-card-info">
+                    <p>EXPRESS & EXPLORE</p>
+                    <h3>Art Journaling</h3>
+                    <span>Discover the style ↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- TRAVEL -->
+            <a href="#travel-journaling"
+               class="style-card style-travel">
+
+                <div class="style-card-image">
+                    <img src="Images/travel1.jpg"
+                         alt="Travel journaling">
+
+                    <span>04</span>
+                </div>
+
+                <div class="style-card-info">
+                    <p>EXPLORE & REMEMBER</p>
+                    <h3>Travel Journaling</h3>
+                    <span>Discover the style ↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- DAILY -->
+            <a href="#daily-journaling"
+               class="style-card style-daily">
+
+                <div class="style-card-image">
+                    <img src="Images/daily1.jpg"
+                         alt="Daily journaling">
+
+                    <span>05</span>
+                </div>
+
+                <div class="style-card-info">
+                    <p>WRITE & REFLECT</p>
+                    <h3>Daily Journaling</h3>
+                    <span>Discover the style ↗</span>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- BRAND STORY -->
+    <section class="diary-note" id="about">
+
+        <img src="Images/old3.jpg"
+             class="diary-decoration diary-decoration-one"
+             alt="">
+
+        <img src="Images/old6.jpg"
+             class="diary-decoration diary-decoration-two"
+             alt="">
+
+        <div class="diary-note-content">
+
+            <p class="style-eyebrow">
+                A LITTLE NOTE FROM US
+            </p>
+
+            <h2>
+                There is beauty <br>
+                in the little <em>things.</em>
+            </h2>
+
+            <p>
+                A forgotten ticket, a handwritten thought,
+                a colorful page, or a moment you never want
+                to forget.
+
+                We believe creativity lives in these little
+                details. Daydream Diaries is a space to
+                collect them, explore them, and make them
+                part of your story.
+            </p>
+
+            <a href="#discover">
+                FIND YOUR CREATIVE CORNER ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    
+
+
+
+<!-- ///////////////////////////////////////////////////////// -->
+<section class="junk-story" id="junk-journaling">
+
+    <div class="junk-story-inner">
+
+        <!-- TEXT CONTENT -->
+        <div class="junk-story-content">
+
+            <p class="junk-eyebrow">A LITTLE ART OF REMEMBERING</p>
+
+            <h2>
+                What is <br>
+                <em>Junk Journaling?</em>
+            </h2>
+
+            <p class="junk-description">
+                Junk journaling is a creative way of turning everyday
+                paper treasures into something meaningful. From old
+                photographs and handwritten notes to vintage tickets,
+                dried flowers, and little paper scraps, every piece
+                becomes part of a story.
+            </p>
+
+            <p class="junk-description">
+                There are no rules and no perfect pages. It's about
+                collecting the little things, layering textures,
+                experimenting with different materials, and creating
+                a journal that feels entirely your own.
+            </p>
+
+            <!-- THREE STEPS -->
+            <div class="junk-steps">
+
+                <div class="junk-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Collect</h3>
+                        <p>Gather paper scraps, photographs, and little keepsakes.</p>
+                    </div>
+                </div>
+
+                <div class="junk-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Create</h3>
+                        <p>Mix textures, layer papers, and decorate your pages.</p>
+                    </div>
+                </div>
+
+                <div class="junk-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Remember</h3>
+                        <p>Turn your collected pieces into memories worth keeping.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="#shop" class="junk-discover-btn">
+                Discover the collection <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- VISUAL GALLERY -->
+        <div class="junk-gallery">
+
+            <figure class="junk-photo photo-one">
+                <img src="Images/junk1.jpg" alt="Junk journaling paper pieces">
+                <figcaption>Little paper treasures</figcaption>
+            </figure>
+
+            <figure class="junk-photo photo-two">
+                <img src="Images/junk2.jpg" alt="Creative journaling details">
+            </figure>
+
+            <figure class="junk-photo photo-three">
+                <img src="Images/junk3.jpg" alt="Vintage journal pages">
+            </figure>
+
+            <figure class="junk-photo photo-four">
+                <img src="Images/junk4.jpg" alt="Journaling materials">
+            </figure>
+
+            <figure class="junk-photo photo-five">
+                <img src="Images/junk5.jpg" alt="Creative journal decorations">
+            </figure>
+
+            <figure class="junk-photo photo-six">
+                <img src="Images/junk6.jpg" alt="A decorated junk journal">
+            </figure>
+
+        </div>
+
+    </div>
+
+</section>
+
+   
+
+
+
+    <!-- /////////////////////////////////////////////////////////////////////// -->
+    
+
+<section class="bullet-story" id="bullet-journaling">
+
+    <div class="bullet-story-inner">
+
+        <!-- TEXT CONTENT -->
+        <div class="bullet-story-content">
+
+            <p class="bullet-eyebrow">A CALMER WAY TO ORGANIZE LIFE</p>
+
+            <h2>
+                Your life, <br>
+                <em>one page at a time.</em>
+            </h2>
+
+            <p class="bullet-description">
+                Bullet journaling is a creative and flexible way to
+                organize your everyday life. It brings together
+                to-do lists, calendars, goals, notes, and habit
+                trackers in one personal notebook.
+            </p>
+
+            <p class="bullet-description">
+                Whether you're planning your week, tracking little
+                habits, or collecting your thoughts, every page
+                becomes a space to reflect, stay organized, and
+                make room for what matters.
+            </p>
+
+
+            <!-- THREE STEPS -->
+            <div class="bullet-steps">
+
+                <div class="bullet-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Plan</h3>
+                        <p>Organize your days, tasks, goals, and priorities.</p>
+                    </div>
+                </div>
+
+                <div class="bullet-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Track</h3>
+                        <p>Follow your habits, routines, progress, and ideas.</p>
+                    </div>
+                </div>
+
+                <div class="bullet-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Reflect</h3>
+                        <p>Look back on your days and celebrate small moments.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <a href="#shop" class="bullet-discover-btn">
+                Explore journal kits <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- VISUAL GALLERY -->
+        <div class="bullet-gallery-wrapper">
+
+            <div class="bullet-gallery-heading">
+                <span>✳</span>
+                LITTLE PAGES, BIG PLANS
+                <span>✳</span>
+            </div>
+
+            <div class="bullet-gallery">
+
+                <figure class="bullet-photo bullet-photo-one">
+                    <img src="Images/bullet1.jpg"
+                         alt="Colorful bullet journal layouts">
+                    <figcaption>Creative layouts</figcaption>
+                </figure>
+
+                <figure class="bullet-photo bullet-photo-two">
+                    <img src="Images/bullet2.jpg"
+                         alt="Botanical bullet journal spread">
+                </figure>
+
+                <figure class="bullet-photo bullet-photo-three">
+                    <img src="Images/bullet3.jpg"
+                         alt="Bullet journal planning pages">
+                </figure>
+
+                <figure class="bullet-photo bullet-photo-four">
+                    <img src="Images/bullet4.jpg"
+                         alt="Color-coded journal trackers">
+                </figure>
+
+                <figure class="bullet-photo bullet-photo-five">
+                    <img src="Images/bullet5.jpg"
+                         alt="Decorated journal planner">
+                </figure>
+
+                <figure class="bullet-photo bullet-photo-six">
+                    <img src="Images/bullet6.jpg"
+                         alt="Bullet journaling stationery">
+                </figure>
+
+                <figure class="bullet-photo bullet-photo-seven">
+                    <img src="Images/bullet7.jpg"
+                         alt="Sleep tracker bullet journal">
+                    <figcaption>Everyday trackers</figcaption>
+                </figure>
+
+            </div>
+
+            <p class="bullet-gallery-note">
+                A little structure, a little creativity, and a lot of you.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+    
+<!-- /////////////////////////////////////////////////////////////////////////////// -->
+
+<section class="art-story" id="art-journaling">
+
+    <div class="art-story-inner">
+
+        <!-- TEXT CONTENT -->
+        <div class="art-story-content">
+
+            <p class="art-eyebrow">A CANVAS FOR YOUR THOUGHTS</p>
+
+            <h2>
+                Make space <br>
+                for <em>creativity.</em>
+            </h2>
+
+            <p class="art-description">
+                Art journaling is a creative way to express your
+                thoughts, feelings, memories, and imagination through
+                art. It combines drawing, painting, collage, lettering,
+                and different materials into one personal journal.
+            </p>
+
+            <p class="art-description">
+                There are no rules about what your pages should look
+                like. You can experiment with colors, mix different
+                textures, collect inspiration, and turn even the
+                smallest ideas into beautiful pieces of art.
+            </p>
+
+
+            <!-- THREE CREATIVE STEPS -->
+            <div class="art-steps">
+
+                <div class="art-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Explore</h3>
+                        <p>Find inspiration in colors, objects, memories, and everyday life.</p>
+                    </div>
+                </div>
+
+                <div class="art-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Experiment</h3>
+                        <p>Mix paints, sketches, collage, lettering, and different textures.</p>
+                    </div>
+                </div>
+
+                <div class="art-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Express</h3>
+                        <p>Turn your imagination and personal stories into creative pages.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <a href="#shop" class="art-discover-btn">
+                Explore art supplies <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- VISUAL GALLERY -->
+        <div class="art-gallery-wrapper">
+
+            <div class="art-gallery-heading">
+                <span>✳</span>
+                YOUR IMAGINATION, ON PAPER
+                <span>✳</span>
+            </div>
+
+            <div class="art-gallery">
+
+                <figure class="art-photo art-photo-one">
+                    <img src="Images/art1.jpg"
+                         alt="Colorful art journal page">
+                    <figcaption>Little inspirations</figcaption>
+                </figure>
+
+                <figure class="art-photo art-photo-two">
+                    <img src="Images/art2.jpg"
+                         alt="Creative illustrated journal">
+                </figure>
+
+                <figure class="art-photo art-photo-three">
+                    <img src="Images/art3.jpg"
+                         alt="Mixed media art journaling">
+                </figure>
+
+                <figure class="art-photo art-photo-four">
+                    <img src="Images/art4.jpg"
+                         alt="Handmade art journal spread">
+                </figure>
+
+                <figure class="art-photo art-photo-five">
+                    <img src="Images/art5.jpg"
+                         alt="Colorful botanical art journal">
+                </figure>
+
+                <figure class="art-photo art-photo-six">
+                    <img src="Images/art6.jpg"
+                         alt="Creative journal with handwritten notes">
+                </figure>
+
+                <figure class="art-photo art-photo-seven">
+                    <img src="Images/art7.jpg"
+                         alt="Nature-inspired art journaling">
+                    <figcaption>Art in everyday moments</figcaption>
+                </figure>
+
+            </div>
+
+            <p class="art-gallery-note">
+                Create freely. Collect inspiration. Tell your story.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- /////////////////////////////////////////////////////////////////////////////// -->
+
+<section class="travel-story" id="travel-journaling">
+
+    <div class="travel-story-inner">
+
+        <!-- TEXT CONTENT -->
+        <div class="travel-story-content">
+
+            <p class="travel-eyebrow">COLLECT MOMENTS, NOT JUST MILESTONES</p>
+
+            <h2>
+                The world <br>
+                <em>between your pages.</em>
+            </h2>
+
+            <p class="travel-description">
+                Travel journaling is a beautiful way to document
+                your adventures and preserve the little details
+                that make every journey special. From photographs
+                and postcards to maps, tickets, and handwritten
+                memories, every page captures a piece of your trip.
+            </p>
+
+            <p class="travel-description">
+                Whether you're exploring a new city, enjoying
+                a weekend getaway, or discovering somewhere
+                completely unfamiliar, your journal becomes
+                a personal collection of places, experiences,
+                and stories worth remembering.
+            </p>
+
+
+            <!-- THREE STEPS -->
+            <div class="travel-steps">
+
+                <div class="travel-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Explore</h3>
+                        <p>Discover new places, collect inspiration, and enjoy the journey.</p>
+                    </div>
+                </div>
+
+                <div class="travel-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Document</h3>
+                        <p>Save photographs, postcards, tickets, and little travel notes.</p>
+                    </div>
+                </div>
+
+                <div class="travel-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Relive</h3>
+                        <p>Turn your experiences into pages you can revisit forever.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <a href="#shop" class="travel-discover-btn">
+                Explore travel kits <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- VISUAL GALLERY -->
+        <div class="travel-gallery-wrapper">
+
+            <div class="travel-gallery-heading">
+                <span>✳</span>
+                POSTCARDS FROM EVERYWHERE
+                <span>✳</span>
+            </div>
+
+            <div class="travel-gallery">
+
+                <figure class="travel-photo travel-photo-one">
+                    <img src="Images/travel1.jpg"
+                         alt="Travel journal with illustrated travel memories">
+                    <figcaption>Dear, somewhere beautiful...</figcaption>
+                </figure>
+
+                <figure class="travel-photo travel-photo-two">
+                    <img src="Images/travel2.jpg"
+                         alt="Travel journal scrapbook spread">
+                </figure>
+
+                <figure class="travel-photo travel-photo-three">
+                    <img src="Images/travel3.jpg"
+                         alt="Travel photographs and collected memories">
+                </figure>
+
+                <figure class="travel-photo travel-photo-four">
+                    <img src="Images/travel4.jpg"
+                         alt="Travel journal documenting a trip">
+                    <figcaption>Collected memories</figcaption>
+                </figure>
+
+                <figure class="travel-photo travel-photo-five">
+                    <img src="Images/travel5.jpg"
+                         alt="Colorful travel scrapbook pages">
+                </figure>
+
+            </div>
+
+            <p class="travel-gallery-note">
+                Every destination has a story. Make yours worth keeping.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- /////////////////////////////////////////////////////////////////////////////// -->
+
+<section class="daily-story" id="daily-journaling">
+
+    <div class="daily-story-inner">
+
+        <!-- TEXT CONTENT -->
+        <div class="daily-story-content">
+
+            <p class="daily-eyebrow">A MOMENT JUST FOR YOURSELF</p>
+
+            <h2>
+                Little moments, <br>
+                <em>lasting memories.</em>
+            </h2>
+
+            <p class="daily-description">
+                Daily journaling is a personal way to capture your
+                thoughts, feelings, experiences, and little moments
+                throughout the day. It gives you a quiet space to
+                pause, put your thoughts into words, and connect
+                with yourself.
+            </p>
+
+            <p class="daily-description">
+                From writing about your day and collecting happy
+                memories to practicing gratitude and reflecting
+                on your experiences, every entry becomes a small
+                piece of your personal story.
+            </p>
+
+
+            <!-- THREE STEPS -->
+            <div class="daily-steps">
+
+                <div class="daily-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Pause</h3>
+                        <p>Take a moment away from the noise and slow down.</p>
+                    </div>
+                </div>
+
+                <div class="daily-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Write</h3>
+                        <p>Put your thoughts, feelings, and everyday experiences into words.</p>
+                    </div>
+                </div>
+
+                <div class="daily-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Reflect</h3>
+                        <p>Look back, appreciate the little things, and see how far you've come.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <a href="#shop" class="daily-discover-btn">
+                Explore daily journal kits <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- VISUAL GALLERY -->
+        <div class="daily-gallery-wrapper">
+
+            <div class="daily-gallery-top">
+                <span>MY LITTLE CORNER</span>
+                <span>VOL. 01 — EVERYDAY NOTES</span>
+            </div>
+
+            <div class="daily-gallery">
+
+                <figure class="daily-photo daily-photo-one">
+                    <img src="Images/daily1.jpg"
+                         alt="Personal diary with handwritten reflections">
+                    <figcaption>Dear diary...</figcaption>
+                </figure>
+
+                <figure class="daily-photo daily-photo-two">
+                    <img src="Images/daily2.jpg"
+                         alt="Daily journal and personal notes">
+                </figure>
+
+                <figure class="daily-photo daily-photo-three">
+                    <img src="Images/daily3.jpg"
+                         alt="Handwritten daily journal entries">
+                    <figcaption>Today's thoughts</figcaption>
+                </figure>
+
+                <figure class="daily-photo daily-photo-four">
+                    <img src="Images/daily4.jpg"
+                         alt="Personal reflection journal">
+                </figure>
+
+                <figure class="daily-photo daily-photo-five">
+                    <img src="Images/daily5.jpg"
+                         alt="Inspirational handwritten journal page">
+                </figure>
+
+            </div>
+
+            <div class="daily-gallery-footer">
+                <span>♡</span>
+                A collection of ordinary days and extraordinary feelings.
+                <span>♡</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- /////////////////////////////////////////////////////////////////////////////// -->
+
+
+
+
+
+<!-- ==================================
+     DAYDREAM DIARIES SHOP
+================================== -->
+
+<section class="shop-section" id="shop">
+
+    <!-- SHOP INTRODUCTION -->
+    <div class="shop-intro">
+
+        <div class="shop-intro-copy">
+
+            <p class="shop-eyebrow">
+                <span>✳</span>
+                THE DAYDREAM SHOP
+            </p>
+
+            <h2>
+                Little things for <br>
+                your next <em>beautiful page.</em>
+            </h2>
+
+            <p>
+                From carefully curated journaling kits to little
+                creative essentials, find everything you need
+                to bring your ideas to life.
+            </p>
+
+            <div class="shop-intro-note">
+                <span>✿</span>
+                MADE FOR YOUR CREATIVE MOMENTS
+            </div>
+
+        </div>
+
+
+        <!-- DECORATIVE SIDE NOTE -->
+        <div class="shop-intro-side">
+
+            <div class="shop-stamp">
+                <span>THE ART OF</span>
+                <strong>creating</strong>
+                <span>EVERY LITTLE DAY</span>
+                <i>✿</i>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SHOP COLLECTION -->
+    <div class="shop-collection" id="shop-products">
+
+
+        <!-- SECTION HEADING -->
+        <div class="shop-collection-heading">
+
+            <div>
+                <p class="shop-eyebrow">OUR LITTLE COLLECTION</p>
+
+                <h2>
+                    Find your next <em>favorite.</em>
+                </h2>
+            </div>
+
+            <p class="shop-results" id="shop-results">
+                25 creative kits
+            </p>
+
+        </div>
+
+
+
+        <!-- FILTER AND SEARCH -->
+        <div class="shop-toolbar">
+
+            <div class="shop-filters">
+
+                <button class="shop-filter active"
+                        data-filter="all"
+                        type="button"
+                        aria-pressed="true">
+                    All collections
+                </button>
+
+                <button class="shop-filter"
+                        data-filter="junk"
+                        type="button"
+                        aria-pressed="false">
+                    Junk
+                </button>
+
+                <button class="shop-filter"
+                        data-filter="bullet"
+                        type="button"
+                        aria-pressed="false">
+                    Bullet
+                </button>
+
+                <button class="shop-filter"
+                        data-filter="art"
+                        type="button"
+                        aria-pressed="false">
+                    Art
+                </button>
+
+                <button class="shop-filter"
+                        data-filter="travel"
+                        type="button"
+                        aria-pressed="false">
+                    Travel
+                </button>
+
+                <button class="shop-filter"
+                        data-filter="daily"
+                        type="button"
+                        aria-pressed="false">
+                    Daily
+                </button>
+
+            </div>
+
+
+            <div class="shop-search">
+
+                <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="10.8" cy="10.8" r="6.8"/>
+                    <path d="M16 16L21 21"/>
+                </svg>
+
+                <input
+                    type="search"
+                    id="shop-search"
+                    placeholder="Find something lovely..."
+                    aria-label="Search products"
+                >
+
+            </div>
+
+        </div>
+
+
+
+        <!-- PRODUCT GRID: CREATED BY JAVASCRIPT -->
+        <div class="shop-product-grid" id="shop-product-grid"
+             aria-live="polite">
+
+        </div>
+
+
+        <!-- EMPTY SEARCH MESSAGE -->
+        <div class="shop-empty" id="shop-empty" hidden>
+
+            <span>✿</span>
+
+            <h3>No little treasures found.</h3>
+
+            <p>Try another search or explore a different collection.</p>
+
+            <button type="button" id="reset-shop">
+                See all collections
+            </button>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- SHOPPING REMINDER -->
+    <div class="shop-reminder">
+
+        <span class="reminder-flower">✿</span>
+
+        <div>
+            <h3>A little reminder before shopping.</h3>
+
+            <p>
+                Sign in to your account or create one to add your
+                favorite kits to your shopping bag.
+            </p>
+        </div>
+
+        <a href="login.html">
+            My account ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer" id="contact">
+
+        <a href="#home" class="footer-brand">
+            Daydream <em>Diaries</em>
+        </a>
+
+        <p>
+            A little space for every story.
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#discover">Journaling</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Story</a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Daydream Diaries</span>
+            <span>MADE FOR YOUR LITTLE DAYDREAMS ♡</span>
+        </div>
+
+    </footer>
+
+
+  
+    <script src="js/script.js"></script>
+    <script src="js/store.js"></script>
+
+</body>
+</html>
+
+<!-- /////////////////////////////////////////////////////////////////////////////// -->

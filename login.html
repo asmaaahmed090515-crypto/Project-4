@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Account | Daydream Diaries</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/store.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body class="account-page">
+
+
+    <header class="account-header">
+
+        <a href="index.html" class="account-brand">
+            Daydream <em>Diaries</em>
+        </a>
+
+        <a href="index.html#shop" class="back-to-shop">
+            ← Back to shop
+        </a>
+
+    </header>
+
+
+
+    <main class="account-main">
+
+        <div class="account-decoration account-decoration-one">✿</div>
+        <div class="account-decoration account-decoration-two">✿</div>
+
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+
+                <span>✳</span>
+
+                <p>WELCOME TO OUR LITTLE WORLD</p>
+
+                <h1>
+                    A place for <em>you.</em>
+                </h1>
+
+                <p class="auth-subtitle">
+                    Sign in to keep your favorite creative treasures
+                    close and ready for your next page.
+                </p>
+
+            </div>
+
+
+            <!-- AUTH TABS -->
+            <div class="auth-tabs">
+
+                <button
+                    type="button"
+                    class="active"
+                    data-auth-tab="login"
+                >
+                    Sign In
+                </button>
+
+                <button
+                    type="button"
+                    data-auth-tab="register"
+                >
+                    Create Account
+                </button>
+
+            </div>
+
+
+
+            <!-- SIGN IN FORM -->
+            <form id="login-form">
+
+                <label for="login-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Your email address"
+                    required
+                >
+
+                <p id="login-message"
+                   class="auth-message"
+                   aria-live="polite"></p>
+
+                <button type="submit" class="auth-submit">
+                    Sign In <span>↗</span>
+                </button>
+
+                <p class="auth-switch-text">
+                    New to Daydream Diaries?
+                    <button type="button" data-auth-tab="register">
+                        Create an account
+                    </button>
+                </p>
+
+            </form>
+
+
+
+            <!-- CREATE ACCOUNT FORM -->
+            <form id="register-form" hidden>
+
+                <label for="register-name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="register-name"
+                    placeholder="What should we call you?"
+                    required
+                >
+
+
+                <label for="register-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="register-email"
+                    placeholder="Your email address"
+                    required
+                >
+
+
+                <p id="register-message"
+                   class="auth-message"
+                   aria-live="polite"></p>
+
+                <button type="submit" class="auth-submit">
+                    Create My Account <span>↗</span>
+                </button>
+
+                <p class="auth-switch-text">
+                    Already have an account?
+                    <button type="button" data-auth-tab="login">
+                        Sign in
+                    </button>
+                </p>
+
+            </form>
+
+
+            <div class="auth-footer">
+                <span>♡</span>
+                EVERY LITTLE STORY STARTS SOMEWHERE.
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <script src="js/store.js"></script>
+
+</body>
+</html>
